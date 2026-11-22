@@ -1,0 +1,256 @@
+/* ==============================
+   DASHBOARD
+============================== */
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 28px;
+}
+
+.page-title {
+    margin-bottom: 8px;
+}
+
+.page-description {
+    color: #64748b;
+}
+
+/* ==============================
+   BOUTON ACTUALISATION
+============================== */
+
+.btn-refresh {
+    border: none;
+    background: #2563eb;
+    color: #ffffff;
+    padding: 11px 18px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-refresh:hover {
+    background: #1d4ed8;
+}
+
+.btn-refresh:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+/* ==============================
+   CARTES
+============================== */
+
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.dashboard-card {
+    background: #ffffff;
+    padding: 24px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.04);
+}
+
+.card-label {
+    font-size: 14px;
+    color: #64748b;
+    margin-bottom: 12px;
+}
+
+.card-value {
+    font-size: 28px;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 10px;
+}
+
+.card-description {
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+/* ==============================
+   TABLEAU
+============================== */
+
+.dashboard-panel {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.panel-header {
+    padding: 22px 24px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.panel-header h2 {
+    margin: 0 0 8px;
+    font-size: 20px;
+}
+
+.panel-header p {
+    margin: 0;
+    color: #64748b;
+}
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.servers-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 750px;
+}
+
+.servers-table th,
+.servers-table td {
+    padding: 16px 20px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.servers-table th {
+    background: #f8fafc;
+    color: #64748b;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.servers-table td {
+    font-size: 14px;
+    color: #334155;
+}
+
+.servers-table tbody tr:hover {
+    background: #f8fafc;
+}
+
+.table-message {
+    text-align: center !important;
+    padding: 30px !important;
+    color: #64748b !important;
+}
+
+/* ==============================
+   STATUT
+============================== */
+
+.status-badge {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.status-up {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.status-down {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.status-maint {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.status-unknown {
+    background: #e2e8f0;
+    color: #475569;
+}
+
+/* ==============================
+   ACTIONS SERVEURS
+============================== */
+
+.server-action {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.disable-button {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.disable-button:hover {
+    background: #fecaca;
+}
+
+.enable-button {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.enable-button:hover {
+    background: #bbf7d0;
+}
+
+/* ==============================
+   ERREUR API
+============================== */
+
+.dashboard-alert {
+    background: #fee2e2;
+    color: #991b1b;
+    border: 1px solid #fecaca;
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin-bottom: 20px;
+}
+
+.dashboard-alert[hidden] {
+    display: none;
+}
+
+/* ==============================
+   RESPONSIVE
+============================== */
+
+@media (max-width: 1100px) {
+    .dashboard-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 650px) {
+    .page-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .dashboard-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-card {
+        padding: 18px;
+    }
+
+    .btn-refresh {
+        width: 100%;
+    }
+}

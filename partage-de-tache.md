@@ -216,12 +216,12 @@ Les valeurs sont illustratives. Les informations doivent être récupérées dep
 
 ### B. Backend à réaliser
 
-- [ ] Récupérer les informations nécessaires au tableau de bord.
-- [ ] Récupérer l'état réel des serveurs via la Runtime API HAProxy.
-- [ ] Récupérer les statistiques utiles.
-- [ ] Désactiver temporairement un serveur.
-- [ ] Réactiver un serveur désactivé.
-- [ ] Gérer les erreurs de communication avec la socket HAProxy.
+- [ok] Récupérer les informations nécessaires au tableau de bord.
+- [ok] Récupérer l'état réel des serveurs via la Runtime API HAProxy.
+- [ok] Récupérer les statistiques utiles.
+- [ok] Désactiver temporairement un serveur.
+- [ok] Réactiver un serveur désactivé.
+- [ok] Gérer les erreurs de communication avec la socket HAProxy.
 
 ### C. API à développer
 

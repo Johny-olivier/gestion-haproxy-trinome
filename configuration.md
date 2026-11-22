@@ -9,3 +9,5 @@ ajouter  avant defaults
 
 installer : socat 
 sudo apt install socat -y
+
+ajouter notre user  groupe dans www-data et actualiser le groupe de notre utilisateur  avec  newgrp www-data
